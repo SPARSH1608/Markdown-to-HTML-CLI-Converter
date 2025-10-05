@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Markdown Preview</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 2rem;
+            line-height: 1.7;
+            background-color: #fdfdfd;
+            color: #333;
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        a {
+            color: #007acc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        pre {
+            background-color: #f6f8fa;
+            padding: 1em;
+            overflow-x: auto;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        code {
+            font-family: monospace;
+            background-color: #f6f8fa;
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
+        blockquote {
+            border-left: 4px solid #dfe2e5;
+            margin: 1.5em 0;
+            padding: 0.5em 1em;
+            color: #6a737d;
+            background: #f9f9f9;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1em 0;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        ul, ol {
+            margin: 1em 0;
+            padding-left: 2em;
+        }
+    </style>
+</head>
+<body>
+<h2>🚀 Building a Markdown to HTML Converter CLI in Rust</h2>
+<p>Check out my latest blog post on Medium:<br />
+<a href="https://medium.com/@sparshgoelk/building-a-markdown-to-html-converter-cli-in-rust-84c6b5bc59a4">Building a Markdown to HTML Converter CLI in Rust</a></p>
+<h3>✨ What you'll learn</h3>
+<ul>
+<li>How to parse Markdown in Rust using <code>pulldown-cmark</code></li>
+<li>How to build a CLI tool with <code>clap</code></li>
+<li>Wrapping generated HTML in a full HTML document with CSS</li>
+<li>Optionally previewing the HTML in the browser</li>
+</ul>
+<h3>💡 Why read this?</h3>
+<p>If you’ve ever wanted a simple tool to convert Markdown files into beautiful HTML — complete with live preview — this post walks you through building exactly that, step-by-step, using Rust.</p>
+<h3>🔧 Example usage</h3>
+<pre><code class="language-bash">cargo run -- --input README.md --output index.html --preview
+</code></pre>
+</body>
+</html>
